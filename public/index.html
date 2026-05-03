@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectoLearn | Your Election Guide</title>
+    <meta name="description" content="A guided, interactive journey to learn the election process step-by-step.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <!-- Progress Indicator -->
+        <div id="progress-container" class="progress-container hidden">
+            <div class="progress-info">
+                <span id="step-count">Step 1 of 5</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div id="progress-bar-fill" class="progress-bar-fill"></div>
+            </div>
+        </div>
+
+        <!-- Central Content Card -->
+        <main id="content-card" class="content-card">
+            <div id="card-inner" class="fade-in">
+                <!-- Content will be injected here via script.js -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
